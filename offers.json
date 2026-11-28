@@ -1,35 +1,46 @@
 [
   {
-    "title": "Cupom Amazon 10% OFF em R$ 80",
+    "title": "Cupom Amazon 25% OFF em Eletrônicos",
     "store": "Amazon",
     "price": 0.01,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/b?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/320476449917940128546804743454.png",
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A23K47B5WMWZDG?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/275424756717942619744761443661.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-11-28T13:41:36.069Z"
+    "updatedAt": "2026-11-28T21:19:02.255Z"
   },
   {
-    "title": "Notebook Gamer Lenovo LOQ IRX9 15.6\" 144Hz - Intel Core i5-13450HX 8GB RAM 512GB SSD RTX 3050 6GB Linux",
+    "title": "Achados da Semana: até 25% OFF em produtos selecionados na Amazon",
     "store": "Amazon",
-    "price": 4099,
-    "oldPrice": 6199,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQJM9NJK?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/538276594317958697518806760776.png",
-    "description": "Oferta encontrada automaticamente no Promobit com 33.88% de desconto.",
+    "price": 0.01,
+    "oldPrice": 0.01,
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A1T14S16ZZGXXO?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/140050711917937929546415073628.png",
+    "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-11-28T13:41:39.898Z"
+    "updatedAt": "2026-11-28T21:19:03.922Z"
   },
   {
-    "title": "Fonte 650W Redragon Charge, 80 Plus Bronze, FRC-650",
+    "title": "Moto G67 5G: Tela 1.5K e Câmera Sony",
     "store": "Amazon",
-    "price": 185,
-    "oldPrice": 438.88,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GBXT62NM?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/479574098017958720913765773716.png",
-    "description": "Oferta encontrada automaticamente no Promobit com 57.85% de desconto.",
+    "price": 865.8,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GLQPPTLR?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/159323999617958697515116645472.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-11-28T13:41:42.870Z"
+    "updatedAt": "2026-11-28T21:19:06.107Z"
+  },
+  {
+    "title": "PlayStation5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
+    "store": "Amazon",
+    "price": 3999,
+    "oldPrice": 4599.9,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/125748993717958999293385859975.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 13.06% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-11-28T21:19:07.681Z"
   }
 ]
