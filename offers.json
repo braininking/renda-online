@@ -1,5 +1,27 @@
 [
   {
+    "title": "Samsung Galaxy A17, 128GB, 4GB",
+    "store": "Amazon",
+    "price": 699,
+    "oldPrice": 1599,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/189900946117964358481612361010.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 56.29% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-05T03:51:52.684Z"
+  },
+  {
+    "title": "Ventilador De Coluna Arno X-treme 7 Cinza 40cm Ve72, 150w, 7 Pás, 3 Velocidades, Oscilação 80º, Power Zone, Modo Noturno",
+    "store": "Amazon",
+    "price": 397.79,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/Ventilador-Arno-VE72-Velocidades-Oscila%C3%A7%C3%A3o/dp/B0F8Y5473Y?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/818860556917964420768029287083.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-05T03:51:56.576Z"
+  },
+  {
     "title": "Cupom Amazon 25% off em Eletrônicos notebook ps5 jbl tablet e selecionados",
     "store": "Amazon",
     "price": 0.01,
@@ -8,17 +30,6 @@
     "image": "https://i.promobit.com.br/600/419260557817964084179484931645.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-04T22:47:30.704Z"
-  },
-  {
-    "title": "Tv 14 Portátil Led 12v USB Tomate Onibus Carro Van MTM-1410",
-    "store": "Amazon",
-    "price": 279,
-    "oldPrice": 624.9,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07X4VR59M?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/851032026217964062793945622564.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 55.35% de desconto.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-04T22:47:32.782Z"
+    "updatedAt": "2026-12-05T03:51:58.027Z"
   }
 ]
