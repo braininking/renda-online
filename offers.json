@@ -1,68 +1,46 @@
 [
   {
-    "title": "Cupom Amazon 15% OFF em Games Selecionados",
+    "title": "Exclusivo Prime: 15% off em Games",
     "store": "Amazon",
     "price": 0.01,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A32ALFU8MEFCGL?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/176653892717938895547979289154.png",
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A32ALFU8MEFCGL?btn_type=ss&language=pt_BR&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/static/p/699529590217965880268203253844.jpg",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:10.399Z"
+    "updatedAt": "2026-12-07T00:08:28.559Z"
   },
   {
-    "title": "Jogo + DLC: Horizon Zero Dawn Remastered - PS5 - Mídia Física",
+    "title": "Cupom Amazon 50% OFF em R$ 80",
     "store": "Amazon",
-    "price": 97.66,
-    "oldPrice": 134,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJMLBPS1?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/372921307917965798305786876798.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 27.12% de desconto.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:15.254Z"
-  },
-  {
-    "title": "PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
-    "store": "Amazon",
-    "price": 4342.91,
+    "price": 0.01,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?m=A1ZZFT5FULY4LN&btn_type=ss&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/315900081117965789311887592148.jpg",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07KTQPT5G/ref=cm_sw_r_as_gl_api_gl_i_8RMH62TV8BXCMRN8TGJH?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/229409098817941730541646132321.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:17.076Z"
+    "updatedAt": "2026-12-07T00:08:30.788Z"
   },
   {
-    "title": "Bundle Nintendo Switch 2 + EA Sports FC 27",
+    "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT Galaxy AI - Grafite",
     "store": "Amazon",
-    "price": 3799,
-    "oldPrice": 4699.9,
-    "affiliateUrl": "https://www.amazon.com.br/clp/B0HKYBZRN1?lv=shuf&social_share=cm_sw_r_apin_dp_2YEC1R48SZJKRDP64ZTX&channelId=704&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/747163464517965794148639876849.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 19.17% de desconto.",
+    "price": 799.11,
+    "oldPrice": 2399,
+    "affiliateUrl": "https://www.amazon.com.br/clp/B0FDX5NC1G?lv=shuf&social_share=cm_sw_r_apan_dp_4ZCMNAE9QY7EJ4FYJ5MR&channelId=704&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/834435209817965953733482903925.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 66.69% de desconto.",
     "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:19.781Z"
+    "updatedAt": "2026-12-07T00:08:32.691Z"
   },
   {
-    "title": "Dragon Quest Monster: The Withered World Switch 2",
+    "title": "Kit 12 Cuecas Boxer Reebok Microfibra",
     "store": "Amazon",
-    "price": 255.42,
-    "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H4P1R8VB?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/939340562517965797107005825557.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit.",
+    "price": 94.5,
+    "oldPrice": 184,
+    "affiliateUrl": "https://www.amazon.com.br/Reebok-Masculinas-Microfibra-Costura-Sortidos/dp/B0CW246HNL?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/649568456517966013753821249632.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 48.64% de desconto.",
     "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:21.714Z"
-  },
-  {
-    "title": "PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
-    "store": "Amazon",
-    "price": 4342,
-    "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?social_share=cm_sw_r_apin_dp_QS40EMGA1AJ5ESTXT5MT&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/898465089317965793521621126275.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-06T18:10:23.471Z"
+    "updatedAt": "2026-12-07T00:08:37.776Z"
   }
 ]
