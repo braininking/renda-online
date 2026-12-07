@@ -1,16 +1,5 @@
 [
   {
-    "title": "Exclusivo Prime: 15% off em Games",
-    "store": "Amazon",
-    "price": 0.01,
-    "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A32ALFU8MEFCGL?btn_type=ss&language=pt_BR&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/static/p/699529590217965880268203253844.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-07T00:08:28.559Z"
-  },
-  {
     "title": "Cupom Amazon 50% OFF em R$ 80",
     "store": "Amazon",
     "price": 0.01,
@@ -19,28 +8,17 @@
     "image": "https://i.promobit.com.br/600/229409098817941730541646132321.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-07T00:08:30.788Z"
+    "updatedAt": "2026-12-07T07:54:54.430Z"
   },
   {
-    "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT Galaxy AI - Grafite",
+    "title": "PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
     "store": "Amazon",
-    "price": 799.11,
-    "oldPrice": 2399,
-    "affiliateUrl": "https://www.amazon.com.br/clp/B0FDX5NC1G?lv=shuf&social_share=cm_sw_r_apan_dp_4ZCMNAE9QY7EJ4FYJ5MR&channelId=704&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/834435209817965953733482903925.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 66.69% de desconto.",
+    "price": 4342,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?social_share=cm_sw_r_apin_dp_QS40EMGA1AJ5ESTXT5MT&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/898465089317965793521621126275.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-07T00:08:32.691Z"
-  },
-  {
-    "title": "Kit 12 Cuecas Boxer Reebok Microfibra",
-    "store": "Amazon",
-    "price": 94.5,
-    "oldPrice": 184,
-    "affiliateUrl": "https://www.amazon.com.br/Reebok-Masculinas-Microfibra-Costura-Sortidos/dp/B0CW246HNL?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/649568456517966013753821249632.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 48.64% de desconto.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-07T00:08:37.776Z"
+    "updatedAt": "2026-12-07T07:54:56.738Z"
   }
 ]
