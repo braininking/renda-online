@@ -1,24 +1,13 @@
 [
   {
-    "title": "Cupom Amazon em Selecionados",
+    "title": "Cupom Amazon 20% off em Raquetes de Tênis",
     "store": "Amazon",
     "price": 0.01,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A82RSQSPPTCFO?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/490934786517966451691816646240.jpg",
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A19BG27J2D4S9F?pd_rd_w=Yfy4y&content-id=amzn1.sym.fcb4c4f2-7b7a-4ca6-881f-20d6b9c1ff0e&pd_rd_wg=3Ymn1&pd_rd_r=99e95a78-e686-4ba0-9ddd-470096413232&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/249131776217938071156885585724.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-08T07:03:22.649Z"
-  },
-  {
-    "title": "KLEVV Bolt V DDR5 32GB (2x16GB) 6000MHz CL30 SK Hynix Chip 1.35V Gaming Desktop Ram Memory",
-    "store": "Amazon",
-    "price": 853,
-    "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CF582CHJ?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/614895352617967123171266062240.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-08T07:03:28.912Z"
+    "updatedAt": "2026-12-08T19:26:45.237Z"
   }
 ]
