@@ -1,35 +1,57 @@
 [
   {
-    "title": "Pé na Estrada: 15% OFF em Automotivo na Amazon",
+    "title": "Só no App: 15% off Marvel e Geek",
     "store": "Amazon",
     "price": 0.01,
-    "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A3JXL6ODALE2ZB?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/176653892717938895547979289154.png",
+    "oldPrice": 0.01,
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A1KOVBXB46IIKU?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/763124087817967329546762448790.jpg",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-09T04:11:16.494Z"
+    "updatedAt": "2026-12-09T17:51:45.348Z"
   },
   {
-    "title": "Suporte Fixo Universal TV 14 a 84 Polegadas",
+    "title": "PlayStation 5 Slim com ASTRO BOT e GT 7",
     "store": "Amazon",
-    "price": 8.91,
-    "oldPrice": 19.9,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BBWPWN9J?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_ss_APJWF9Z23GM40RAG2K5H&channelId=704&plpRedirect=mhFallback&tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/948977448717967889418077570483.jpg",
-    "description": "Oferta encontrada automaticamente no Promobit com 55.23% de desconto.",
-    "source": "Promobit",
-    "updatedAt": "2026-12-09T04:11:20.100Z"
-  },
-  {
-    "title": "Jogo de Toalhas 5 Peças Aconchego 100% Algodão Branco",
-    "store": "Amazon",
-    "price": 18,
+    "price": 4494,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H764VJ3V?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/708511185817967869572731032299.jpg",
+    "affiliateUrl": "https://www.amazon.com.br/PlayStation%C2%AE5-Slim-Disk-Pacote-Turismo/dp/B0F8R9NDXC/ref=pd_lpo_d_sccl_1/145-4197672-2010062?pd_rd_w=25M5j&content-id=amzn1.sym.a2197dac-0fbe-4cc8-beca-b52f96ea33d5&pd_rd_wg=jEIWY&pd_rd_r=3e59570e-1829-4b4f-b826-2ccf1416db05&pd_rd_i=B0F8R9NDXC&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/398452094217968369013492368257.jpg",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-09T04:11:22.520Z"
+    "updatedAt": "2026-12-09T17:51:47.957Z"
+  },
+  {
+    "title": "Apple Watch Ultra 3 GPS + Cellular 49mm",
+    "store": "Amazon",
+    "price": 4799,
+    "oldPrice": 11799,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FQHYCMSY?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/120317292817968376741154965247.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 59.33% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-09T17:51:49.824Z"
+  },
+  {
+    "title": "Aspirador Pó e Água Philco PAS08A 1500W",
+    "store": "Amazon",
+    "price": 188,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GT76ZTPX?lv=&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/190997539917968376735824976020.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-09T17:51:53.244Z"
+  },
+  {
+    "title": "Headset Gamer Alienware Com Fio AW520H | Drivers HiRes Dolby Atmos Mic USB Adaptador 3,5 mm incluído Peso 297 g",
+    "store": "Amazon",
+    "price": 552.38,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C69ZGQ58?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/687072138117968377318666699941.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-09T17:51:55.015Z"
   }
 ]
