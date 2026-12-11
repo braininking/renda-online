@@ -1,13 +1,57 @@
 [
   {
-    "title": "Universo Heroico: 15% OFF em produtos Marvel na Amazon",
+    "title": "Smart TV LG UHD AI UA75 50 polegadas HDR10 Pro Processador 7 AI Ger 8 webOS 25",
+    "store": "Amazon",
+    "price": 1963.14,
+    "oldPrice": 2265.98,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8KGXJ44?social_share=cm_sw_r_apin_dp_QWXQZ2CGFX36X4JP3SV2&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/790203017217969521335608507357.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 13.36% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-11T13:53:20.087Z"
+  },
+  {
+    "title": "Cupom Amazon 40% OFF em Beleza e Mercado",
     "store": "Amazon",
     "price": 0.01,
-    "oldPrice": 0.01,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A2H8FBRK2BCSS3?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/176653892717938895547979289154.png",
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A4CEWY7YXIWBM?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/259330893117938332284659527201.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-11T00:00:04.724Z"
+    "updatedAt": "2026-12-11T13:53:22.207Z"
+  },
+  {
+    "title": "TP-Link Archer TX50E Placa de Rede Wi-Fi 6 PCI Express AX3000 para PC com Bluetooth 5.0",
+    "store": "Amazon",
+    "price": 200,
+    "oldPrice": 289,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B087ML9XMX?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/503186984517969960719886045387.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 30.8% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-11T13:53:24.800Z"
+  },
+  {
+    "title": "Console Nintendo Switch 2 - Modelo Internacional",
+    "store": "Amazon",
+    "price": 3590.14,
+    "oldPrice": 4599.9,
+    "affiliateUrl": "https://www.amazon.com.br/Nintendo-Nacional-Port%C3%A1til-Dom%C3%A9stico-Garantia/dp/B0F6D7MQQB?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/566135875317969966633646145533.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 21.95% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-11T13:53:25.669Z"
+  },
+  {
+    "title": "Console Nintendo Switch 2 Modelo Internacional",
+    "store": "Amazon",
+    "price": 3590,
+    "oldPrice": 4599.9,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F3GWXLTS?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/565393884117969966034571591626.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 21.95% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-11T13:53:27.600Z"
   }
 ]
