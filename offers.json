@@ -1,13 +1,35 @@
 [
   {
-    "title": "Cupom de 30% OFF em Games Selecionados",
+    "title": "Cupom Amazon 15% off Marvel e Geek LEGO PS5",
     "store": "Amazon",
     "price": 0.01,
     "oldPrice": null,
-    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A1XW46O2ZHVRRN?tag=ofertaradar03-20",
-    "image": "https://i.promobit.com.br/600/987934558817951087487049239096.png",
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A1KOVBXB46IIKU?pd_rd_w=6B3w2&content-id=amzn1.sym.91259f93-a6bb-4def-981e-0539a9a7a8e6&pd_rd_wg=MYIjb&pd_rd_r=a84babf3-b607-4cd2-b8a6-63cb8eb39d15&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/176653892717938895547979289154.png",
     "description": "Oferta encontrada automaticamente no Promobit.",
     "source": "Promobit",
-    "updatedAt": "2026-12-12T06:48:02.742Z"
+    "updatedAt": "2026-12-12T22:45:37.059Z"
+  },
+  {
+    "title": "Cupom Amazon 15% off em Decoração Casa e Cozinha",
+    "store": "Amazon",
+    "price": 0.01,
+    "oldPrice": null,
+    "affiliateUrl": "https://www.amazon.com.br/promotion/psp/A2VWAVA96H75K3?pd_rd_w=Ykr9T&content-id=amzn1.sym.f6637805-c6a0-4917-8e7c-e0fcb7cc79a1&pd_rd_wg=MYIjb&pd_rd_r=a84babf3-b607-4cd2-b8a6-63cb8eb39d15&tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/176653892717938895547979289154.png",
+    "description": "Oferta encontrada automaticamente no Promobit.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-12T22:45:38.633Z"
+  },
+  {
+    "title": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
+    "store": "Amazon",
+    "price": 223,
+    "oldPrice": 679.8,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TS4K54?tag=ofertaradar03-20",
+    "image": "https://i.promobit.com.br/600/214004456517971144566757555177.jpg",
+    "description": "Oferta encontrada automaticamente no Promobit com 67.2% de desconto.",
+    "source": "Promobit",
+    "updatedAt": "2026-12-12T22:45:43.425Z"
   }
 ]
